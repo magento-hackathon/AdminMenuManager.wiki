@@ -1,0 +1,4 @@
+- Hide
+- Move
+- Create
+- Rename
